@@ -1,0 +1,16 @@
+$ git clone pack1 clone-ammcreate
+$ cd clone-ammcreate && git rev-parse HEAD
+379daaa099fb22a90d53b7a172cfe3dae2a89e56
+$ python3 evidence/2026-12-25-ammcreate/harness/model.py > /tmp/harness-out.json 2>/tmp/harness-err.log; echo exit:$?; cat /tmp/harness-err.log
+exit:0
+HARNESS PASS: 48/48 cases passed
+digest: 5d7bfa5e2f09d145f4c15d07678231669ab7815218f2bb744d61230d8580cd98
+$ cd evidence/2026-12-25-ammcreate && sha256sum -c MANIFEST.sha256
+REPORT.md: OK
+INDEX.md: OK
+harness/model.py: OK
+scripts/verify-upstream-pin.sh: OK
+logs/harness.json: OK
+logs/harness.log: OK
+clean-clone-transcript.txt: OK
+CLEAN CLONE PASS
