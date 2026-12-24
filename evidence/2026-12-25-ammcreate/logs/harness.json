@@ -1,0 +1,249 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type35_delegatable_required_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_only_mask",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_amm_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fix_universal_number_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "both_features_on_reaches_preflight",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "ltamm_object_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "base_fee_one_owner_reserve",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_same_issue_bad_tokens",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_same_currency_diff_issuer_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_amount1_zero_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_amount2_zero_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_amount_negative_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_bad_currency_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_xrp_nonzero_issuer_bad_issuer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_trading_fee_1000_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_trading_fee_1001_bad_fee",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_trading_fee_zero_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_existing_amm_duplicate",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_require_auth1_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_require_auth2_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_frozen_either_asset",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_default_ripple_iou",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_xrp_skips_ripple_check",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_issuer_ripple_pass_clawback_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_reserve_zero_insuf_reserve_line",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_insufficient_xrp_unfunded",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_insufficient_iou_unfunded",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_self_issuer_iou_exempt",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_lp_token_asset1_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_lp_token_asset2_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_vault_address_collision",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_vault_feature_no_collision_check",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_clawback_feature_skips_check",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_clawback_issuer_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_clawback_xrp_exempt",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_pseudo_account_failure_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_lp_line_exists_duplicate",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_lp_tokens_sqrt",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_amm_fields_sorted_issues",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_vote_auction_init_nonzero_fee",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_vote_auction_init_zero_fee_absent",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_dirlink_failure_sandbox_discarded",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_send_lpt_failure_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_send_asset1_failure_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_iou_line_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_amm_node_flag_iou_not_xrp",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_success_sandbox_and_order_books",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_pseudo_account_flags_and_sequence",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "5d7bfa5e2f09d145f4c15d07678231669ab7815218f2bb744d61230d8580cd98",
+  "overall_pass": true,
+  "passed": 48,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 48
+}
